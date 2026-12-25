@@ -1,0 +1,28 @@
+{
+  "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-devanagari-standard-normal.woff2": {
+    "file": "assets/anek-devanagari-devanagari-standard-normal-C1VRhjJ_.woff2",
+    "src": "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-devanagari-standard-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-ext-standard-normal.woff2": {
+    "file": "assets/anek-devanagari-latin-ext-standard-normal-BsIwy_T4.woff2",
+    "src": "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-ext-standard-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-standard-normal.woff2": {
+    "file": "assets/anek-devanagari-latin-standard-normal-CisEhFtX.woff2",
+    "src": "node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-standard-normal.woff2"
+  },
+  "resources/js/main.jsx": {
+    "file": "assets/main-BtYw5tQt.js",
+    "name": "main",
+    "src": "resources/js/main.jsx",
+    "isEntry": true,
+    "css": [
+      "assets/main-D2V5iMBB.css"
+    ],
+    "assets": [
+      "assets/anek-devanagari-devanagari-standard-normal-C1VRhjJ_.woff2",
+      "assets/anek-devanagari-latin-ext-standard-normal-BsIwy_T4.woff2",
+      "assets/anek-devanagari-latin-standard-normal-CisEhFtX.woff2"
+    ]
+  }
+}
