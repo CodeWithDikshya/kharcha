@@ -13,7 +13,8 @@ function lastUsed() {
         return JSON.parse(localStorage.getItem(LAST_USED)) ?? {};
     } catch {
         return {};
-    }
+    } 
+
 }
 
 /** Add an expense (no id) or edit one (with id). */
